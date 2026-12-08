@@ -14,11 +14,11 @@ tooling:
 | Repo | Patch | What it does |
 |---|---|---|
 | `openstack/ironic` | [Add state, target_provision_state, duration_seconds to node history](https://review.opendev.org/c/openstack/ironic/+/989994) | Data model + fields for tracking node state transitions |
-| `openstack/ironic` | [Populate node_history state fields](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | Wires the fields into the provisioning flow |
-| `openstack/ironic` | [Add request context user tracking to node history records](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | Records *who* triggered each state change |
-| `openstack/ironic` | [Expose new node history fields in API v1.115](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | API version bump + schema for the new fields |
-| `openstack/python-ironicclient` | [Add new fields to node history detailed view](https://review.opendev.org/q/owner:edomfeh+repo:openstack/python-ironicclient) | Client-side support for the new API |
-| `openstack/bifrost` | [Document enhanced node history CLI usage](https://review.opendev.org/q/owner:edomfeh+repo:openstack/bifrost) | User-facing docs for the new capability |
+| `openstack/ironic` | [Populate node_history state fields](https://review.opendev.org/c/openstack/ironic/+/993208/19) | Wires the fields into the provisioning flow |
+| `openstack/ironic` | [Add request context user tracking to node history records](https://review.opendev.org/c/openstack/ironic/+/993901) | Records *who* triggered each state change |
+| `openstack/ironic` | [Expose new node history fields in API v1.115](https://review.opendev.org/c/openstack/ironic/+/1001182)| API version bump + schema for the new fields |
+| `openstack/python-ironicclient` | [Add new fields to node history detailed view]()[ ](https://review.opendev.org/c/openstack/python-ironicclient/+/1000705)| Client-side support for the new API |
+| `openstack/bifrost` | [Document enhanced node history CLI usage](https://review.opendev.org/c/openstack/bifrost/+/1002083) | User-facing docs for the new capability |
 
 **6 merged patches** · 3 repositories · reviewed by OpenStack core maintainers.
 
