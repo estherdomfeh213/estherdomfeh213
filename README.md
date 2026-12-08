@@ -13,7 +13,7 @@ tooling:
 
 | Repo | Patch | What it does |
 |---|---|---|
-| `openstack/ironic` | [Add state, target_provision_state, duration_seconds to node history](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | Data model + fields for tracking node state transitions |
+| `openstack/ironic` | [Add state, target_provision_state, duration_seconds to node history](https://review.opendev.org/c/openstack/ironic/+/989994) | Data model + fields for tracking node state transitions |
 | `openstack/ironic` | [Populate node_history state fields](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | Wires the fields into the provisioning flow |
 | `openstack/ironic` | [Add request context user tracking to node history records](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | Records *who* triggered each state change |
 | `openstack/ironic` | [Expose new node history fields in API v1.115](https://review.opendev.org/q/owner:edomfeh+repo:openstack/ironic) | API version bump + schema for the new fields |
